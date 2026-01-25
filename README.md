@@ -188,23 +188,13 @@ Each piece is displayed with a 5-character code:
 - Moving onto your own pieces
 - Moving into check (not implemented)
 
-## Project Structure
 
-```
-b725/Games/under_testing/
-├── chess_2_1_test.c      # Main source code
-├── chess_2_1_test.exe    # Pre-compiled Windows executable
-├── README.md             # This file
-├── TODO.md               # Development tasks and progress
-└── OLD/                  # Archived/old versions
-```
 
 ## Building from Source
 
 ### Using GCC (Linux/Mac/WSL)
 ```bash
 # Navigate to the directory
-cd b725/Games/under_testing
 
 # Compile
 gcc chess_2_1_test.c -o chess_2_1_test
@@ -215,7 +205,6 @@ gcc chess_2_1_test.c -o chess_2_1_test
 
 ### Using MinGW (Windows)
 ```cmd
-cd b725\Games\under_testing
 gcc chess_2_1_test.c -o chess_2_1_test.exe
 chess_2_1_test.exe
 ```
@@ -291,4 +280,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 
 *Happy Chess Playing! ♟️*
+
 
